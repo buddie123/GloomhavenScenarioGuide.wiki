@@ -24,6 +24,7 @@ Theses iterations will be grouped into the following stages that describe produc
 
 ### Initial Version W/Dummy Data 
 - An ideal UI state prototype of the app with a working version of the core features. The prototype only allows the user to manipulate dummy user data from a predefined initial state
+* [Iteration 1 - Create express lookup page, no links](https://github.com/buddie123/GloomhavenScenarioGuide/projects/1)
 
 ### Version w/o Dummy Data 
 - A more complete version of the app that allow the users to input and manipulate their own data. In particular, this version of the app accounts for some of the non-ideal UI states

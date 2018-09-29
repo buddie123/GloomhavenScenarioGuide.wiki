@@ -2,7 +2,7 @@ This project is under development and will undergo many evolutions and editions 
 This page contains an up-to-date roadmap of where the project is heading and where the project is as it progresses through each stage.
 
 ## Initial Design Stage
-1. Identify the use-cases of the app and break each use-case into tasks.
+1. Identify the use-cases of the app and break each use-case into tasks. -**IN PROGRESS**
 2. Break each task into stories.
 3. Create an ideal UI state mock-up with copy
 4. Get feedback
